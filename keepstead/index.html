@@ -4,7 +4,7 @@
      Served at trajectorylabs.io/keepstead/. Links to the parent site are relative.
      Facts come from the keepstead repo (keepstead-mobile/src, docs/planning.md) as of Nov 28, 2026.
      STORE STATE SWITCH: data-store="soon" (Coming soon pill, no badge, no store link)
-                         data-store="live" (Apple badge). At launch: put the App Store id in both badge links,
+                         data-store="live" (Apple and Google Play badges; flip only when both stores are live). At launch: put the App Store id in both Apple badge links (Play links already use com.trajectorylabs.keepstead),
                          uncomment the smart banner meta, add phone screenshots, and set data-store on
                          privacy.html and support.html too. No prices on this page until Plus ships and
                          App Store Connect confirms them.
@@ -14,8 +14,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- SLOT: page meta -->
-<title>Keepstead: Emergency Prep. Private supply tracker for iPhone</title>
-<meta name="description" content="Keepstead is a private, offline tracker for your emergency supplies. Know what you have, how many days of water and food it covers, and get reminded before anything expires. No account. Coming soon for iPhone.">
+<title>Keepstead: Emergency Prep. Private supply tracker for iPhone and Android</title>
+<meta name="description" content="Keepstead is a private, offline tracker for your emergency supplies. Know what you have, how many days of water and food it covers, and get reminded before anything expires. No account. Coming soon to the App Store and Google Play.">
 <link rel="canonical" href="https://trajectorylabs.io/keepstead/">
 <meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
@@ -24,7 +24,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajectory Labs">
 <meta property="og:title" content="Keepstead: Emergency Prep">
-<meta property="og:description" content="A private, offline tracker for your emergency supplies: what you have, how long it lasts, and what expires next. Coming soon for iPhone.">
+<meta property="og:description" content="A private, offline tracker for your emergency supplies: what you have, how long it lasts, and what expires next. Coming soon to the App Store and Google Play.">
 <meta property="og:url" content="https://trajectorylabs.io/keepstead/">
 <meta property="og:image" content="https://trajectorylabs.io/keepstead/icon.png">
 <meta property="og:image:width" content="512">
@@ -99,7 +99,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <p class="label">Prepare &middot; iPhone &middot; Emergency supplies</p>
+      <p class="label">Prepare &middot; iPhone and Android &middot; Emergency supplies</p>
       <div class="app-id">
         <img src="assets/app-icon.webp" width="76" height="76" alt="Keepstead app icon: a cream lantern with an orange flame on olive green">
         <div>
@@ -116,10 +116,13 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
         <a class="store-badge store-live" href="https://apps.apple.com/app/idAPP_ID" aria-label="Download Keepstead on the App Store">
           <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store">
         </a>
+        <a class="store-badge store-live" href="https://play.google.com/store/apps/details?id=com.trajectorylabs.keepstead" aria-label="Get Keepstead on Google Play">
+          <img src="../shared/google-play-badge.png" width="188" height="56" alt="Get it on Google Play">
+        </a>
         <a class="btn secondary" href="#features">See what's inside</a>
       </div>
-      <p class="cta-note store-soon">Coming soon to the App Store for iPhone. No account needed.</p>
-      <p class="cta-note store-live">On the App Store for iPhone. No account needed.</p>
+      <p class="cta-note store-soon">Coming soon to the App Store for iPhone and Google Play for Android. No account needed.</p>
+      <p class="cta-note store-live">On the App Store for iPhone and Google Play for Android. No account needed.</p>
     </div>
 
     <div class="hero-art" aria-hidden="true">
@@ -204,7 +207,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
       </div>
       <div class="card">
         <span class="big">Backups you own</span>
-        <p>Turn on automatic backups to your own iCloud Drive, or export a file through the share sheet whenever you like.</p>
+        <p>On iPhone, turn on automatic backups to your own iCloud Drive. On Android, your Google account backup can include Keepstead. Or export a file through the share sheet whenever you like.</p>
       </div>
     </div>
   </div>
@@ -216,13 +219,16 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
     <div class="section-head cta-head">
       <p class="label accent">Get Keepstead</p>
       <h2 class="store-soon">Almost ready.</h2>
-      <p class="store-soon">Keepstead is in testing. The App Store link will appear here when it launches.</p>
+      <p class="store-soon">Keepstead is in testing. App Store and Google Play links will appear here when it launches.</p>
       <h2 class="store-live">Get ready, stay ready.</h2>
-      <p class="store-live">On the App Store for iPhone. No account needed.</p>
+      <p class="store-live">On the App Store for iPhone and Google Play for Android. No account needed.</p>
     </div>
     <div class="cta">
       <a class="store-badge store-live" href="https://apps.apple.com/app/idAPP_ID" aria-label="Download Keepstead on the App Store">
         <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store" loading="lazy">
+      </a>
+      <a class="store-badge store-live" href="https://play.google.com/store/apps/details?id=com.trajectorylabs.keepstead" aria-label="Get Keepstead on Google Play">
+        <img src="../shared/google-play-badge.png" width="188" height="56" alt="Get it on Google Play" loading="lazy">
       </a>
       <a class="btn secondary" href="../#apps">More apps from Trajectory Labs</a>
     </div>
@@ -248,7 +254,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
 <!-- ============ SHARED CHROME: footer (SLOT: legal line) ============ -->
 <footer class="footer">
   <div class="wrap">
-    <p class="legal">Keepstead is a record-keeping tool, not emergency advice. Follow guidance from your local emergency management agency. <span class="store-live">Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</span></p>
+    <p class="legal">Keepstead is a record-keeping tool, not emergency advice. Follow guidance from your local emergency management agency. <span class="store-live">Apple, the Apple logo and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></p>
     <div class="row">
       <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
       <nav aria-label="Footer">
