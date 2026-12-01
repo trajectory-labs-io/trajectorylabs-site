@@ -163,9 +163,10 @@ section{padding:112px 0}
 
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px 32px;box-shadow:0 1px 2px rgba(15,27,45,.04)}
-.step .n{width:44px;height:44px;border-radius:14px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;line-height:1;margin-bottom:22px}
-.step h3{margin-bottom:10px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px 26px;box-shadow:0 1px 2px rgba(15,27,45,.04)}
+.step-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.step .n{width:40px;height:40px;border-radius:12px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px;line-height:1;flex:none}
+.step h3{margin:0}
 .step p{color:var(--ink2);font-size:17px}
 
 /* answers */
@@ -298,7 +299,7 @@ footer a:hover{color:var(--ink)}
   .alert{position:relative;left:auto;top:auto;width:min(100%,calc(330*var(--u)));margin-top:calc(-24*var(--u))}
   .badge-float{display:none}
   .stat{padding:72px 0}
-  .step{padding:26px 22px 28px}
+  .step{padding:22px 20px 24px}
   .answers{padding:28px 16px 16px}
   .ans-head{margin:0 6px 20px}
   .honest{padding:26px 22px}
@@ -428,18 +429,24 @@ footer a:hover{color:var(--ink)}
     </div>
     <div class="steps">
       <div class="step reveal">
-        <div class="n" aria-hidden="true">1</div>
-        <h3>Set it up on your next visit</h3>
+        <div class="step-head">
+          <div class="n" aria-hidden="true">1</div>
+          <h3>Set it up on your next visit</h3>
+        </div>
         <p>Install SafeLane on their iPhone and yours. A short guided checklist walks you through the protections Apple already includes, then turns on SafeLane's text filter, which quietly moves scam texts from unknown numbers to Junk.</p>
       </div>
       <div class="step reveal">
-        <div class="n" aria-hidden="true">2</div>
-        <h3>They check anything that feels off</h3>
+        <div class="step-head">
+          <div class="n" aria-hidden="true">2</div>
+          <h3>They check anything that feels off</h3>
+        </div>
         <p>A text, a link, a screenshot of a pop-up. They share it to SafeLane or tap one big button, and get a plain answer in seconds.</p>
       </div>
       <div class="step reveal">
-        <div class="n" aria-hidden="true">3</div>
-        <h3>You hear when it matters</h3>
+        <div class="step-head">
+          <div class="n" aria-hidden="true">3</div>
+          <h3>You hear when it matters</h3>
+        </div>
         <p>If something looks like a scam, or they tap Help, your phone lights up with what happened and a one-tap call back. Quiet the rest of the time.</p>
       </div>
     </div>
