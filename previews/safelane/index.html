@@ -92,6 +92,7 @@ section{padding:112px 0}
 .who-label{display:block;font-size:15px;font-weight:600;color:var(--muted);margin:0 6px 8px}
 .who-label i{font-style:normal;font-weight:500}
 .who-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.who+.who{margin-top:2px}
 .who label{position:relative;display:block}
 .who input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
 .who label span{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;background:#F4F7FB;color:var(--ink2);font-size:15px;line-height:1.2;font-weight:600;text-align:center;cursor:pointer;transition:border-color .15s,background .15s,color .15s;-webkit-tap-highlight-color:transparent;white-space:nowrap}
@@ -269,7 +270,7 @@ footer a:hover{color:var(--ink)}
   .stage{--u:.9px}
 }
 @media(min-width:601px) and (max-width:1000px),(min-width:1160px){
-  .hero .who-opts{display:flex;flex-wrap:wrap}
+  .hero .who-opts:not(.phone-opts){display:flex;flex-wrap:wrap}
 }
 @media(max-width:1000px){
   .hero{padding:48px 0 88px}
@@ -296,7 +297,7 @@ footer a:hover{color:var(--ink)}
   .stage{width:auto;height:auto;display:flex;flex-direction:column;align-items:center}
   .stage::before{left:0;top:10%;width:100%;height:70%}
   .phone{position:relative;top:auto;left:auto}
-  .alert{position:relative;left:auto;top:auto;width:min(100%,calc(330*var(--u)));margin-top:calc(-24*var(--u))}
+  .alert{position:relative;left:auto;top:auto;width:min(100%,calc(330*var(--u)));margin-top:calc(-108*var(--u))}
   .badge-float{display:none}
   .stat{padding:72px 0}
   .step{padding:22px 20px 24px}
@@ -363,6 +364,13 @@ footer a:hover{color:var(--ink)}
             <label><input type="radio" name="who" value="grandparent"><span>A grandparent</span></label>
             <label><input type="radio" name="who" value="family"><span>Other family</span></label>
             <label><input type="radio" name="who" value="me"><span>Myself</span></label>
+          </div>
+        </div>
+        <div class="who" role="radiogroup" aria-label="Which phone do they use? (optional)">
+          <span class="who-label">Which phone do they use? <i>(optional)</i></span>
+          <div class="who-opts phone-opts">
+            <label><input type="radio" name="phone" value="iphone"><span>iPhone</span></label>
+            <label><input type="radio" name="phone" value="android"><span>Android</span></label>
           </div>
         </div>
         <p class="form-msg" role="status" aria-live="polite"></p>
@@ -488,7 +496,7 @@ footer a:hover{color:var(--ink)}
     <div class="honest reveal">
       <h3>What it won't do</h3>
       <ul>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A4F05" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5M12 16.5h.01"/><circle cx="12" cy="12" r="9.5"/></svg><span><b>Promise to stop every scam.</b> Nothing can, and anyone who says so is selling something.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A4F05" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5M12 16.5h.01"/><circle cx="12" cy="12" r="9.5"/></svg><span><b>Catch every scam.</b> No app can. Scams change every week, so when SafeLane isn't sure, it says so.</span></li>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A4F05" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5M12 16.5h.01"/><circle cx="12" cy="12" r="9.5"/></svg><span><b>Spy on them.</b> No reading their conversations, listening to calls or tracking where they go.</span></li>
         <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A4F05" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5M12 16.5h.01"/><circle cx="12" cy="12" r="9.5"/></svg><span><b>Replace you.</b> It's a calm second opinion and a faster way to reach you, so they don't face a pushy caller alone.</span></li>
       </ul>
@@ -551,6 +559,13 @@ footer a:hover{color:var(--ink)}
               <label><input type="radio" name="who" value="me"><span>Myself</span></label>
             </div>
           </div>
+          <div class="who" role="radiogroup" aria-label="Which phone do they use? (optional)">
+            <span class="who-label">Which phone do they use? <i>(optional)</i></span>
+            <div class="who-opts phone-opts">
+              <label><input type="radio" name="phone" value="iphone"><span>iPhone</span></label>
+              <label><input type="radio" name="phone" value="android"><span>Android</span></label>
+            </div>
+          </div>
           <p class="form-msg" role="status" aria-live="polite"></p>
           <button class="btn btn-dark" type="submit">Join the waitlist</button>
         </form>
@@ -593,9 +608,10 @@ footer a:hover{color:var(--ink)}
       clear();
       if(!re.test(em)){fail('Please enter a valid email address.');f.email.setAttribute('aria-invalid','true');f.email.focus();return}
       var who=(f.querySelector('input[name=who]:checked')||{}).value||'';
+      var phone=(f.querySelector('input[name=phone]:checked')||{}).value||'';
       busy=true;btn.disabled=true;var label=btn.textContent;btn.textContent='Joining…';
       function reset(){busy=false;btn.disabled=false;btn.textContent=label}
-      fetch('/api/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,who:who,company:f.company.value,ms:Date.now()-t0,src:(f.closest&&f.closest('#join'))?'#join':''})})
+      fetch('/api/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,who:who,phone:phone,company:f.company.value,ms:Date.now()-t0,src:(f.closest&&f.closest('#join'))?'#join':''})})
         .then(function(r){return r.json().catch(function(){return{}}).then(function(d){return{ok:r.ok,d:d||{}}})})
         .then(function(x){
           reset();
@@ -603,6 +619,7 @@ footer a:hover{color:var(--ink)}
             try{localStorage.setItem('sl_joined','1')}catch(e){}
             joined();
             var done=f.parentNode.querySelector('.done');
+            if(done&&phone==='android'){var dp=done.querySelector('p');if(dp)dp.textContent="SafeLane is iPhone first. We'll email you if we build it for Android."}
             if(done){try{done.focus({preventScroll:true})}catch(e){done.focus()}}
           }
           else{fail((typeof x.d.error==='string'&&x.d.error)||'Something went wrong. Please try again.')}
