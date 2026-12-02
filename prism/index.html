@@ -1,6 +1,7 @@
 <!doctype html>
 <!-- ============================================================
-     Trajectory Labs app page (from the hamprep-site template, see TEMPLATE.md).
+     Trajectory Labs app page, SHORT version: summary, store badges and a link out to prism-focus.com,
+     which keeps the full details (features, screenshots, privacy policy). Example for Jonathon, Dec 2026.
      Served at trajectorylabs.io/prism/. All links to the parent site are relative.
      Copy, icon and screenshots come from the prism-task-focus repo (prism-web/ marketing site and prism-mobile/assets).
      STORE STATE: live on the App Store (iPhone and iPad) and on Google Play (Android) as of Nov 28, 2026.
@@ -55,6 +56,10 @@
   --accent: #a5a8ff; --accent-ink: #a5a8ff; --accent-soft: #22214a;
   --accent-glow: rgba(165, 168, 255, .22); --accent-shadow: rgba(165, 168, 255, .4); --on-accent: #0b1513;
 }
+/* Short page: the link out sits on its own row under the store badges. */
+.cta + .cta { margin-top: 18px; }
+.more { display: flex; gap: 18px 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.more .section-head { margin-bottom: 0; }
 </style>
 <script>
 // Always open at the top unless the link points at a section (#...).
@@ -74,8 +79,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
     </a>
     <span class="crumb"><span class="sep" aria-hidden="true">/</span><img src="assets/app-icon.webp" width="26" height="26" alt="">Prism</span>
     <nav class="nav-links" aria-label="Page">
-      <a href="#features">Features</a>
-      <a href="#privacy">Privacy</a>
+      <a href="https://prism-focus.com">prism-focus.com</a>
       <a href="#support">Support</a>
       <a class="keep" href="../#apps">More apps</a>
     </nav>
@@ -83,7 +87,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
 </header>
 
 <main id="main">
-<!-- ============ HERO ============ -->
+<!-- ============ HERO: the summary ============ -->
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
@@ -105,7 +109,9 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
         <a class="store-badge store-live" href="https://play.google.com/store/apps/details?id=com.trajectorylabs.prism" aria-label="Get Prism on Google Play">
           <img src="../shared/google-play-badge.png" width="188" height="56" alt="Get it on Google Play">
         </a>
-        <a class="btn secondary" href="https://prism-focus.com">Visit prism-focus.com</a>
+      </div>
+      <div class="cta">
+        <a class="btn accent" href="https://prism-focus.com">Visit prism-focus.com</a>
       </div>
       <p class="cta-note">Free on the App Store for iPhone and iPad and on Google Play for Android, with no sign-up.</p>
     </div>
@@ -118,137 +124,15 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
   </div>
 </section>
 
-<!-- ============ STATS (facts from prism-focus.com and its privacy policy) ============ -->
-<section class="section" aria-label="At a glance">
-  <div class="wrap">
-    <div class="stats">
-      <div><div class="num accent">3</div><div class="what">Kinds of lists: tasks, checklists and routines</div></div>
-      <div><div class="num">Today</div><div class="what">One screen for what's due across every list</div></div>
-      <div><div class="num">90 days</div><div class="what">Of finished tasks kept in the Log</div></div>
-      <div><div class="num">0</div><div class="what">Accounts, ads or trackers</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SCREENSHOTS (from prism-web/public/assets) ============ -->
-<section class="section" id="inside">
-  <div class="wrap">
+<!-- ============ LINK OUT: full details live on the app's own site ============ -->
+<section class="section" aria-label="More about Prism">
+  <div class="wrap more">
     <div class="section-head">
-      <p class="label">What's inside</p>
-      <h2>Simple lists that keep up with you.</h2>
-      <p>Projects, errands, groceries, packing and the things you do every week, each in a list made for it.</p>
+      <p class="label accent">More about Prism</p>
+      <h2>The full tour is on prism-focus.com.</h2>
+      <p>Features, screenshots, what's new and the privacy policy, kept up to date by the team that builds Prism.</p>
     </div>
-    <div class="shots">
-      <figure class="shot">
-        <img src="assets/shot-lists.webp" width="518" height="1126" loading="lazy" decoding="async" alt="Lists screen with a task list, a groceries checklist, a soccer bag routine, a home projects list and a morning routine">
-        <figcaption><b>Every list in one place</b>Task lists, checklists and routines side by side.</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="assets/shot-typing.webp" width="518" height="1126" loading="lazy" decoding="async" alt="Adding the task Call Sam tomorrow 3pm, with the due date set to tomorrow at 3:00 PM automatically">
-        <figcaption><b>Due dates as you type</b>"Call Sam tomorrow 3pm" sets the date and time for you.</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="assets/shot-share.webp" width="518" height="1126" loading="lazy" decoding="async" alt="Add to Prism sheet with four shared items, a list picker and an Add 4 tasks button">
-        <figcaption><b>Share from any app</b>Send text from notes, messages or the web straight to a list.</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="assets/shot-reminder.webp" width="518" height="1126" loading="lazy" decoding="async" alt="Edit task sheet with a due date, a 2:30 PM time and a reminder one hour before">
-        <figcaption><b>Reminders on time</b>At the due time, 15 minutes, an hour or a day before, or that morning.</figcaption>
-      </figure>
-      <figure class="shot">
-        <img src="assets/shot-focus.webp" width="518" height="1126" loading="lazy" decoding="async" alt="Focus mode turned on, showing only three starred tasks">
-        <figcaption><b>Focus mode</b>Star a few tasks and hide the rest.</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FEATURES ============ -->
-<section class="section" id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="label">Features</p>
-      <h2>The little things, done right.</h2>
-      <p>Everything you need to keep track of the day, and nothing that gets in the way.</p>
-    </div>
-    <div class="grid">
-      <div class="card accent-top">
-        <span class="idx">01</span>
-        <h3>Today, at a glance</h3>
-        <p>Everything overdue, due today and in focus, from every list, on one screen. Check things off right there, with undo if you tapped too soon.</p>
-      </div>
-      <div class="card accent-top">
-        <span class="idx">02</span>
-        <h3>Three kinds of lists</h3>
-        <p>Task lists with due dates and reminders, checklists you clear in one tap, and routines that reset by hand or every day or week.</p>
-      </div>
-      <div class="card accent-top">
-        <span class="idx">03</span>
-        <h3>Quick to add</h3>
-        <p>Natural dates like tomorrow, Friday or 3pm, and paste a whole list to turn each line into its own item.</p>
-      </div>
-      <div class="card accent-top">
-        <span class="idx">04</span>
-        <h3>Widgets</h3>
-        <p>See what's due today on your home screen and lock screen without opening the app.</p>
-      </div>
-      <div class="card accent-top">
-        <span class="idx">05</span>
-        <h3>Profiles</h3>
-        <p>Keep Personal and Work apart, each with its own lists, and drag lists and tasks into the order that works for you.</p>
-      </div>
-      <div class="card accent-top">
-        <span class="idx">06</span>
-        <h3>A daily check-in</h3>
-        <p>An optional nudge each day to look over your lists, and a Log that keeps what you finished for 90 days.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PRIVACY SUMMARY (from prism-focus.com/privacy, effective Nov 26, 2026) ============ -->
-<section class="section" id="privacy">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="label">Privacy</p>
-      <h2>Your lists stay yours.</h2>
-      <p>The short version from Prism's privacy policy. <a href="https://prism-focus.com/privacy/">Read the full privacy policy</a>.</p>
-    </div>
-    <div class="privacy-strip">
-      <div class="card">
-        <span class="big">Nothing collected</span>
-        <p>No sign-up or account. Prism doesn't send your lists or anything else to us or anyone else.</p>
-      </div>
-      <div class="card">
-        <span class="big">Stored on your device</span>
-        <p>Your lists, tasks and reminders live in the app on your phone, and reminders are scheduled right on the device.</p>
-      </div>
-      <div class="card">
-        <span class="big">Backed up to your own account</span>
-        <p>On iPhone and iPad, iCloud Backup keeps a copy in your own iCloud. On Android, your device backup can include Prism in your own Google account.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SECOND CTA ============ -->
-<section class="section" aria-label="Get the app">
-  <div class="wrap">
-    <div class="section-head cta-head">
-      <p class="label accent">Get Prism</p>
-      <h2>Get your lists in order.</h2>
-      <p>Prism is free on the App Store for iPhone and iPad and on Google Play for Android, with no sign-up.</p>
-    </div>
-    <div class="cta">
-      <a class="store-badge store-live" href="https://apps.apple.com/us/app/prism-focus-task-manager/id6761664849" aria-label="Download Prism on the App Store">
-        <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store" loading="lazy">
-      </a>
-      <a class="store-badge store-live" href="https://play.google.com/store/apps/details?id=com.trajectorylabs.prism" aria-label="Get Prism on Google Play">
-        <img src="../shared/google-play-badge.png" width="188" height="56" alt="Get it on Google Play" loading="lazy">
-      </a>
-      <a class="btn secondary" href="https://prism-focus.com">Visit prism-focus.com</a>
-      <a class="btn secondary" href="../#apps">More apps from Trajectory Labs</a>
-    </div>
+    <a class="btn secondary" href="https://prism-focus.com">Go to prism-focus.com</a>
   </div>
 </section>
 </main>
