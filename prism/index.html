@@ -60,6 +60,7 @@
 .cta + .cta { margin-top: 18px; }
 .more { display: flex; gap: 18px 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .more .section-head { margin-bottom: 0; }
+.nowrap { white-space: nowrap; }
 </style>
 <script>
 // Always open at the top unless the link points at a section (#...).
@@ -129,7 +130,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
   <div class="wrap more">
     <div class="section-head">
       <p class="label accent">More about Prism</p>
-      <h2>The full tour is on prism-focus.com.</h2>
+      <h2>The full tour is on <span class="nowrap">prism-focus.com</span>.</h2>
       <p>Features, screenshots, what's new and the privacy policy, kept up to date by the team that builds Prism.</p>
     </div>
     <a class="btn secondary" href="https://prism-focus.com">Go to prism-focus.com</a>
