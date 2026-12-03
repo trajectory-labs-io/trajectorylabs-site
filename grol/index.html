@@ -8,13 +8,13 @@
                          uncomment the smart banner meta, confirm prices against App Store Connect,
                          add screenshots, a privacy.html and a support.html.
      ============================================================ -->
-<html lang="en" data-store="soon">
+<html lang="en" data-store="live">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- SLOT: page meta -->
 <title>GROL Pass: FCC Commercial Radio Exam Prep for iPhone and iPad</title>
-<meta name="description" content="Practice for the FCC GROL and Ship Radar Endorsement exams (Elements 1, 3 and 8) with an explanation for every question and practice exams in the real format. Coming soon for iPhone and iPad.">
+<meta name="description" content="Practice for the FCC GROL and Ship Radar Endorsement exams (Elements 1, 3 and 8) with an explanation for every question and practice exams in the real format. For iPhone and iPad.">
 <link rel="canonical" href="https://trajectorylabs.io/grol/">
 <meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
@@ -23,7 +23,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajectory Labs">
 <meta property="og:title" content="GROL Pass: FCC Commercial Radio Exam Prep">
-<meta property="og:description" content="Elements 1, 3 and 8 with an explanation for every question. Free to start, one-time unlocks, no subscription. Coming soon.">
+<meta property="og:description" content="Elements 1, 3 and 8 with an explanation for every question. Free to start, one-time unlocks, no subscription.">
 <meta property="og:url" content="https://trajectorylabs.io/grol/">
 <meta property="og:image" content="https://trajectorylabs.io/grol/icon.png">
 <meta property="og:image:width" content="512">
@@ -31,11 +31,9 @@
 <meta property="og:image:alt" content="GROL Pass app icon: a white radar scope on a teal to navy background">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="GROL Pass: FCC Commercial Radio Exam Prep">
-<meta name="twitter:description" content="Elements 1, 3 and 8 with an explanation for every question. Free to start, one-time unlocks, no subscription. Coming soon.">
+<meta name="twitter:description" content="Elements 1, 3 and 8 with an explanation for every question. Free to start, one-time unlocks, no subscription.">
 <meta name="twitter:image" content="https://trajectorylabs.io/grol/icon.png">
-<!-- Smart App Banner: turn on at launch with the real id.
-<meta name="apple-itunes-app" content="app-id=APP_ID">
--->
+<meta name="apple-itunes-app" content="app-id=6837027549">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
@@ -59,7 +57,9 @@
 :root[data-theme="dark"] { --accent-ink: #5cc8e6; --accent-soft: #12303a; --accent-glow: rgba(56, 182, 216, .2); --accent-shadow: rgba(56, 182, 216, .35); }
 /* GROL only: no screenshots before launch, so the hero shows the app icon in place of a phone. */
 .hero-icon { position: relative; width: min(78%, 300px); height: auto; border-radius: 22.5%; box-shadow: 0 30px 60px -20px var(--accent-shadow), var(--shadow); }
-@media (max-width: 860px) { .hero-icon { width: min(56%, 220px); } }
+@media (max-width: 860px) { .hero-icon { width: min(56%, 220px); }
+  /* the square icon is shorter than the shared orb: give the orb room so it never covers the CTA note */
+  .hero-art { padding: 48px 0; } .hero-art .orb { width: min(70%, 300px); } }
 /* Three plans, not four */
 .plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 900px) { .plans.three { grid-template-columns: 1fr; } }
@@ -104,8 +104,8 @@
 
       <div class="cta">
         <span class="soon-pill store-soon"><span class="dot" aria-hidden="true"></span>Coming soon</span>
-        <!-- Live state: Apple's official badge, artwork untouched. Replace APP_ID at launch. -->
-        <a class="store-badge store-live" href="https://apps.apple.com/app/idAPP_ID" aria-label="Download GROL Pass on the App Store">
+        <!-- Live state: Apple's official badge, artwork untouched. -->
+        <a class="store-badge store-live" href="https://apps.apple.com/app/id6837027549" aria-label="Download GROL Pass on the App Store">
           <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store">
         </a>
         <a class="btn secondary" href="#features">See what's inside</a>
@@ -183,7 +183,7 @@
     <div class="section-head">
       <p class="label">Pricing</p>
       <h2>Free to start. Pay once for what you need.</h2>
-      <p>No subscription, no account, no ads. Planned prices at launch; the App Store will show the final price.</p>
+      <p>No subscription, no account, no ads. US prices shown; the App Store shows the price in your currency.</p>
     </div>
     <div class="pricing">
       <div class="free">
@@ -217,7 +217,7 @@
         <div class="plan-note">
           <span>One-time purchase, no subscription</span>
           <span>Restore Purchases on any new device</span>
-          <span>Planned US prices</span>
+          <span>Family Sharing included</span>
         </div>
       </div>
     </div>
@@ -260,7 +260,7 @@
       <p class="store-live">Free on the App Store for iPhone and iPad. Unlock more whenever you are ready.</p>
     </div>
     <div class="cta">
-      <a class="store-badge store-live" href="https://apps.apple.com/app/idAPP_ID" aria-label="Download GROL Pass on the App Store">
+      <a class="store-badge store-live" href="https://apps.apple.com/app/id6837027549" aria-label="Download GROL Pass on the App Store">
         <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store" loading="lazy">
       </a>
       <a class="btn secondary" href="https://trajectorylabs.io/#apps">More apps from Trajectory Labs</a>
@@ -273,9 +273,9 @@
 <section class="band" id="support">
   <div class="wrap">
     <div>
-      <p class="label">Questions</p>
-      <h2>Want to know more before launch?</h2>
-      <p>Email us and we will reply within two business days.</p>
+      <p class="label">Support</p>
+      <h2>Stuck on a question, or found a wrong answer?</h2>
+      <p>Email us and we will reply within two business days. Every reported question is checked against the official FCC pool. <a href="support.html">Common questions are answered on the support page</a>.</p>
     </div>
     <div class="band-mail">
       <a class="mail" href="mailto:support@trajectorylabs.io">support@trajectorylabs.io</a>
