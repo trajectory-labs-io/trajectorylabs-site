@@ -1,0 +1,247 @@
+<!doctype html>
+<!-- ============================================================
+     Trajectory Labs app page (from the hamprep template, see hamprep/TEMPLATE.md).
+     Served at trajectorylabs.io/yadda/. Coming soon: no store badge, no prices.
+     Facts come from the Yadda channel notes (Dec 2026). Claim nothing they don't support.
+     STORE STATE SWITCH: data-store="soon" now. At launch: add a badge with the real App Store id,
+     a smart banner, screenshots, a privacy.html and a support.html.
+     ============================================================ -->
+<html lang="en" data-store="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yadda: Private Voice Dictation for Mac</title>
+<meta name="description" content="Hold a key, speak, and Yadda types what you said wherever your cursor is. Transcription runs on your Mac, with no subscription. Coming soon.">
+<link rel="canonical" href="https://trajectorylabs.io/yadda/">
+<meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trajectory Labs">
+<meta property="og:title" content="Yadda: Private Voice Dictation for Mac">
+<meta property="og:description" content="Hold a key, talk, and your words land at the cursor in any app. Transcribed on your Mac. Coming soon.">
+<meta property="og:url" content="https://trajectorylabs.io/yadda/">
+<meta property="og:image" content="https://trajectorylabs.io/yadda/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Yadda app icon: a white microphone stand shaped like a Y holding a coral microphone, on deep indigo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Yadda: Private Voice Dictation for Mac">
+<meta name="twitter:description" content="Hold a key, talk, and your words land at the cursor in any app. Transcribed on your Mac. Coming soon.">
+<meta name="twitter:image" content="https://trajectorylabs.io/yadda/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../shared/app-page.css">
+<!-- SLOT: per-app accent. Yadda coral, from the icon's mic. Light: --accent-ink #c22a52 is 5.3:1 on --bg, 5.6:1 on white, 4.6:1 on --accent-soft. Dark: #ff8aa0 is 8.3:1 on #0b1513, 7.1:1 on the dark soft. Dark ink #2a0a12 on the fill is 6.1:1. -->
+<style>
+:root {
+  --accent: #ff5a78;
+  --accent-ink: #c22a52;
+  --accent-soft: #ffe1e6;
+  --accent-glow: rgba(255, 90, 120, .22);
+  --accent-shadow: rgba(194, 42, 82, .4);
+  --on-accent: #2a0a12;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent-ink: #ff8aa0; --accent-soft: #3a1622; --accent-shadow: rgba(255, 90, 120, .35); }
+}
+:root[data-theme="dark"] { --accent-ink: #ff8aa0; --accent-soft: #3a1622; --accent-shadow: rgba(255, 90, 120, .35); }
+/* Coming soon, no screenshots yet: the hero shows the app icon in place of a device. */
+.hero-icon { position: relative; width: min(78%, 300px); height: auto; border-radius: 22.5%; box-shadow: 0 30px 60px -20px var(--accent-shadow), var(--shadow); }
+@media (max-width: 860px) { .hero-icon { width: min(56%, 220px); } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="https://trajectorylabs.io" aria-label="Trajectory Labs home">
+      <svg viewBox="0 0 564 771" aria-hidden="true"><rect x="0" y="0" width="234" height="184" rx="6" fill="var(--teal)"/><path d="M233 184 H564 V361 H421 V500 C421 552 462 588 520 588 H564 V771 C370 771 238 650 233 470 Z" fill="var(--mint)"/></svg>
+      Trajectory Labs
+    </a>
+    <span class="crumb"><span class="sep" aria-hidden="true">/</span><img src="assets/app-icon.webp" width="26" height="26" alt="">Yadda</span>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a class="keep" href="https://trajectorylabs.io/#apps">More apps</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="label">Speak &middot; Mac &middot; Voice dictation</p>
+      <div class="app-id">
+        <img src="assets/app-icon.webp" width="76" height="76" alt="Yadda app icon: a white microphone stand shaped like a Y holding a coral microphone, on deep indigo">
+        <div>
+          <div class="name">Yadda</div>
+          <div class="tag">Private voice dictation</div>
+        </div>
+      </div>
+      <h1>Say it once. <span class="accent">Yadda types it.</span></h1>
+      <p class="lead">Hold a key, talk, and let go. Yadda turns your speech into text and puts it right where your cursor is, in any app. Transcription runs on your Mac, so your voice stays with you.</p>
+      <div class="cta">
+        <span class="soon-pill store-soon"><span class="dot" aria-hidden="true"></span>Coming soon</span>
+        <a class="btn secondary" href="#how">See how it works</a>
+      </div>
+      <p class="cta-note store-soon">Coming soon for Mac. No subscription.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb"></div>
+      <div class="dots"><i></i><i></i><i></i><i></i></div>
+      <img class="hero-icon" src="assets/hero-icon.webp" width="520" height="520" alt="" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">How it works</p>
+      <h2>Talk instead of type.</h2>
+      <p>One key, no windows to switch to, nothing to copy and paste.</p>
+    </div>
+    <div class="grid">
+      <div class="card accent-top">
+        <span class="idx">01</span>
+        <h3>Hold the key</h3>
+        <p>Click into any text box, an email, a doc, a chat, and hold Yadda's hotkey.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">02</span>
+        <h3>Speak naturally</h3>
+        <p>Say what you want to write, at your normal pace. A small pill shows Yadda is listening.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">03</span>
+        <h3>Let go</h3>
+        <p>Your words are transcribed on your Mac and typed in at the cursor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Features</p>
+      <h2>Fast, private dictation that stays out of the way.</h2>
+      <p>Built for people who think faster than they type.</p>
+    </div>
+    <div class="grid">
+      <div class="card accent-top">
+        <h3>Works in any app</h3>
+        <p>Text lands wherever your cursor is: mail, notes, chat, documents or the browser.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Transcribed on your Mac</h3>
+        <p>Speech recognition runs on your own Mac, not on a server, so it is quick and private.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Recent transcripts at hand</h3>
+        <p>Copy your last transcript or pick a recent one from the pill's menu if you need it again.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Security first</h3>
+        <p>Designed from day one for people who handle sensitive words: no cloud transcription and nothing sent to us.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>No subscription</h3>
+        <p>Dictation that runs on your own computer has no reason to charge you every month.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>More devices coming</h3>
+        <p>Mac comes first, with Windows and iPhone on the way.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="privacy">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Privacy</p>
+      <h2>Your voice stays on your Mac.</h2>
+      <p>What you say is yours. Yadda is built so it never has to leave your computer.</p>
+    </div>
+    <div class="privacy-strip">
+      <div class="card">
+        <span class="big">On-device</span>
+        <p>Your audio is turned into text on your Mac, not uploaded for transcription.</p>
+      </div>
+      <div class="card">
+        <span class="big">Nothing sent to us</span>
+        <p>No analytics on what you say, and nothing you dictate goes to Trajectory Labs.</p>
+      </div>
+      <div class="card">
+        <span class="big">Works offline</span>
+        <p>Once set up, Yadda keeps working without an internet connection.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Get the app">
+  <div class="wrap">
+    <div class="section-head cta-head">
+      <p class="label accent">Get Yadda</p>
+      <h2>Almost ready to listen.</h2>
+      <p>Yadda is in testing on Mac now. A download link will appear here when it launches.</p>
+    </div>
+    <div class="cta">
+      <a class="btn secondary" href="https://trajectorylabs.io/#apps">More apps from Trajectory Labs</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="band" id="support">
+  <div class="wrap">
+    <div>
+      <p class="label">Questions</p>
+      <h2>Want to know more before launch?</h2>
+      <p>Email us and we will reply within two business days.</p>
+    </div>
+    <div class="band-mail">
+      <a class="mail" href="mailto:support@trajectorylabs.io">support@trajectorylabs.io</a>
+      <button class="btn secondary" type="button" data-copy="support@trajectorylabs.io" hidden>Copy email</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="legal">Mac and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. Windows is a trademark of the Microsoft group of companies.</p>
+    <div class="row">
+      <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="mailto:support@trajectorylabs.io">Support</a>
+        <a href="https://trajectorylabs.io">Trajectory Labs</a>
+      </nav>
+      <span>Made in Oklahoma</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Copy email button: only shown when the clipboard API exists. Pure enhancement.
+(function () {
+  var b = document.querySelector('[data-copy]');
+  if (!b || !navigator.clipboard) return;
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+      var t = b.textContent; b.textContent = 'Copied'; b.setAttribute('data-done', '');
+      setTimeout(function () { b.textContent = t; b.removeAttribute('data-done'); }, 1800);
+    });
+  });
+})();
+</script>
+</body>
+</html>

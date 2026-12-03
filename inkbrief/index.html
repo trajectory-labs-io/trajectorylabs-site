@@ -1,0 +1,247 @@
+<!doctype html>
+<!-- ============================================================
+     Trajectory Labs app page (from the hamprep template, see hamprep/TEMPLATE.md).
+     Served at trajectorylabs.io/inkbrief/. Coming soon: no store badge, no prices.
+     Facts come from the Inkbrief channel notes (Dec 2026). Claim nothing they don't support.
+     STORE STATE SWITCH: data-store="soon" now. At launch: add a badge with the real App Store id,
+     a smart banner, screenshots, a privacy.html and a support.html.
+     ============================================================ -->
+<html lang="en" data-store="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inkbrief: Handwritten Meeting Notes to Action Items for iPad</title>
+<meta name="description" content="Write meeting notes by hand with Apple Pencil, tap Process, and Inkbrief turns them into tasks and events for Reminders and Calendar. Your ink is kept. Coming soon for iPad.">
+<link rel="canonical" href="https://trajectorylabs.io/inkbrief/">
+<meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trajectory Labs">
+<meta property="og:title" content="Inkbrief: Handwritten Notes to Action Items">
+<meta property="og:description" content="Write by hand with Apple Pencil, tap Process, review, and send tasks and events to Reminders and Calendar. Coming soon for iPad.">
+<meta property="og:url" content="https://trajectorylabs.io/inkbrief/">
+<meta property="og:image" content="https://trajectorylabs.io/inkbrief/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Inkbrief app icon: a white click pen as the I and two pages as the B, one with writing lines and one with a check, on navy">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Inkbrief: Handwritten Notes to Action Items">
+<meta name="twitter:description" content="Write by hand with Apple Pencil, tap Process, review, and send tasks and events to Reminders and Calendar. Coming soon for iPad.">
+<meta name="twitter:image" content="https://trajectorylabs.io/inkbrief/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../shared/app-page.css">
+<!-- SLOT: per-app accent. Inkbrief blue, from the icon's #4a88ff. Light: --accent-ink #1d5bd6 is 5.6:1 on --bg, 6.0:1 on white, 4.8:1 on --accent-soft. Dark: #7fa8ff is 7.9:1 on #0b1513, 6.3:1 on the dark soft. Dark ink #0a1430 on the fill is 5.4:1. -->
+<style>
+:root {
+  --accent: #4a88ff;
+  --accent-ink: #1d5bd6;
+  --accent-soft: #dde8ff;
+  --accent-glow: rgba(74, 136, 255, .22);
+  --accent-shadow: rgba(29, 91, 214, .4);
+  --on-accent: #0a1430;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent-ink: #7fa8ff; --accent-soft: #16264a; --accent-shadow: rgba(74, 136, 255, .35); }
+}
+:root[data-theme="dark"] { --accent-ink: #7fa8ff; --accent-soft: #16264a; --accent-shadow: rgba(74, 136, 255, .35); }
+/* Coming soon, no screenshots yet: the hero shows the app icon in place of a device. */
+.hero-icon { position: relative; width: min(78%, 300px); height: auto; border-radius: 22.5%; box-shadow: 0 30px 60px -20px var(--accent-shadow), var(--shadow); }
+@media (max-width: 860px) { .hero-icon { width: min(56%, 220px); } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="https://trajectorylabs.io" aria-label="Trajectory Labs home">
+      <svg viewBox="0 0 564 771" aria-hidden="true"><rect x="0" y="0" width="234" height="184" rx="6" fill="var(--teal)"/><path d="M233 184 H564 V361 H421 V500 C421 552 462 588 520 588 H564 V771 C370 771 238 650 233 470 Z" fill="var(--mint)"/></svg>
+      Trajectory Labs
+    </a>
+    <span class="crumb"><span class="sep" aria-hidden="true">/</span><img src="assets/app-icon.webp" width="26" height="26" alt="">Inkbrief</span>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a class="keep" href="https://trajectorylabs.io/#apps">More apps</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="label">Capture &middot; iPad and Apple Pencil &middot; Meeting notes</p>
+      <div class="app-id">
+        <img src="assets/app-icon.webp" width="76" height="76" alt="Inkbrief app icon: a white click pen as the I and two pages as the B, one with writing lines and one with a check, on navy">
+        <div>
+          <div class="name">Inkbrief</div>
+          <div class="tag">Handwritten notes to action items</div>
+        </div>
+      </div>
+      <h1>Take notes by hand. <span class="accent">Leave with your to-do list.</span></h1>
+      <p class="lead">Write freely with Apple Pencil, the way you already take notes. Tap Process and Inkbrief reads your pages, finds the tasks and dates, and sends them to Reminders and Calendar once you have checked them.</p>
+      <div class="cta">
+        <span class="soon-pill store-soon"><span class="dot" aria-hidden="true"></span>Coming soon</span>
+        <a class="btn secondary" href="#how">See how it works</a>
+      </div>
+      <p class="cta-note store-soon">Coming soon to the App Store for iPad.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb"></div>
+      <div class="dots"><i></i><i></i><i></i><i></i></div>
+      <img class="hero-icon" src="assets/hero-icon.webp" width="520" height="520" alt="" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">How it works</p>
+      <h2>From ink to action in three steps.</h2>
+      <p>No templates and no special symbols. Just write.</p>
+    </div>
+    <div class="grid">
+      <div class="card accent-top">
+        <span class="idx">01</span>
+        <h3>Write freely</h3>
+        <p>Take notes in a notebook with Apple Pencil during the meeting, in your own handwriting and your own layout.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">02</span>
+        <h3>Tap Process</h3>
+        <p>An AI vision model reads the whole page, so it sees your notes in context, and pulls out the action items and dates.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">03</span>
+        <h3>Review and send</h3>
+        <p>Check every item on the review screen, change what you like, then send tasks to Reminders and events to Calendar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Features</p>
+      <h2>Built for people who think with a pen.</h2>
+      <p>Keep the focus of handwriting and still get organized output.</p>
+    </div>
+    <div class="grid">
+      <div class="card accent-top">
+        <h3>Real ink, real notebooks</h3>
+        <p>Write on the page with Apple Pencil. Your handwriting is never replaced; the original pages stay in the notebook.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Reads whole pages</h3>
+        <p>Inkbrief reads each page as a whole, arrows, margins and all, instead of guessing line by line.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>You approve every item</h3>
+        <p>Nothing is added anywhere until you review it. Edit, drop or keep each action item before it goes out.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Reminders and Calendar</h3>
+        <p>Approved tasks go to Apple Reminders and events go to Apple Calendar, the apps you already use.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Choose your AI per notebook</h3>
+        <p>Pick which AI provider reads each notebook, so personal notes and other notes can follow different rules.</p>
+      </div>
+      <div class="card accent-top">
+        <h3>Made for iPad</h3>
+        <p>Designed for iPad and Apple Pencil from the start, in portrait or landscape.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="privacy">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Privacy</p>
+      <h2>Your notes stay on your iPad.</h2>
+      <p>No account with us, and no Trajectory Labs server in the middle.</p>
+    </div>
+    <div class="privacy-strip">
+      <div class="card">
+        <span class="big">On your iPad</span>
+        <p>Your notebooks and pages are stored on your iPad, not on our servers.</p>
+      </div>
+      <div class="card">
+        <span class="big">No server of ours</span>
+        <p>Inkbrief has no backend. Nothing you write is sent to Trajectory Labs.</p>
+      </div>
+      <div class="card">
+        <span class="big">Your AI, your choice</span>
+        <p>When you tap Process, a page goes only to the AI provider you chose for that notebook.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Get the app">
+  <div class="wrap">
+    <div class="section-head cta-head">
+      <p class="label accent">Get Inkbrief</p>
+      <h2>Almost ready to write.</h2>
+      <p>Inkbrief is in testing on iPad now. The App Store link will appear here when it launches.</p>
+    </div>
+    <div class="cta">
+      <a class="btn secondary" href="https://trajectorylabs.io/#apps">More apps from Trajectory Labs</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="band" id="support">
+  <div class="wrap">
+    <div>
+      <p class="label">Questions</p>
+      <h2>Want to know more before launch?</h2>
+      <p>Email us and we will reply within two business days.</p>
+    </div>
+    <div class="band-mail">
+      <a class="mail" href="mailto:support@trajectorylabs.io">support@trajectorylabs.io</a>
+      <button class="btn secondary" type="button" data-copy="support@trajectorylabs.io" hidden>Copy email</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="legal">Apple, iPad, Apple Pencil, Reminders and Calendar are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
+    <div class="row">
+      <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="mailto:support@trajectorylabs.io">Support</a>
+        <a href="https://trajectorylabs.io">Trajectory Labs</a>
+      </nav>
+      <span>Made in Oklahoma</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Copy email button: only shown when the clipboard API exists. Pure enhancement.
+(function () {
+  var b = document.querySelector('[data-copy]');
+  if (!b || !navigator.clipboard) return;
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+      var t = b.textContent; b.textContent = 'Copied'; b.setAttribute('data-done', '');
+      setTimeout(function () { b.textContent = t; b.removeAttribute('data-done'); }, 1800);
+    });
+  });
+})();
+</script>
+</body>
+</html>
