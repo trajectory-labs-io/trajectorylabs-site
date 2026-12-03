@@ -1,8 +1,9 @@
 # STATE: trajectorylabs.io
 
-Stage: live (company site; not an app, no pipeline stage)   Updated: 2026-11-25 by Claude (Play badges)
+Stage: live (company site; not an app, no pipeline stage)   Updated: 2026-12-03 by Claude (GROL support and privacy)
 
 ## Where things stand
+- Dec 3, 2026: LIVE (Wes approved): worker old-darkness-5aae pin moved 4e6b589 -> **64a4167**: GROL Pass support and privacy pages (grol/support.html, grol/privacy.html) and grolpass/privacy.html (GROL build 2's Settings links there). Only the PIN constant changed; ASSETS binding, keep_assets, compat 2026-02-08 kept. Prod version a0d61b30; rollback: pin 4e6b58980572e08d3302ba18b9bdd4334830db92 (version d1f89aa8). Checked live: the three new pages, /, /grol/, /hamprep/, /prism/, hamprep subdomain 301. GROL's App Store listing will use grol/support.html and grol/privacy.html.
 - Nov 25, 2026 (later): worker pin moved 63cb603 -> **8fb9d01** (Wes approved): homepage app cards show store badges on their own row under the label on every card that has them (Revest, MythicRep, HamPrep). Prod worker version c9ce8f88. Rollback: pin 63cb603 / version 39ed69a4.
 - Nov 25, 2026: worker pin moved e7307e8 -> **63cb603** (Wes approved): Google Play badges for Revest Analyzer and MythicRep on the homepage cards and both app pages (shared/google-play-badge.png, Google's official badge), Android in their copy, Google trademark line in their footers. Prod worker version 39ed69a4. Rollback: set PIN back to e7307e8849827e0961691b17dc830a8a287d4dd1 (version d61f8188). Checked live: homepage cards, /revest/, /mythic-rep/, hamprep subdomain redirect.
 - Nov 24, 2026: worker pin moved 004f29f -> **e7307e8** (Wes approved): new DishDecoded icon and current app screens (Ada's branch claude/project-thread-cpf5np, fast-forwarded into main). Rollback: set PIN back to 004f29fd28e9f3adfebca807f286132aae1c12e4. Only the PIN constant in worker.js changed; assets binding kept. Checked live: pages 200, all referenced images 200, hamprep 301 intact. The July-date screenshot item below is resolved by this.
