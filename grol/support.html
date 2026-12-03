@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-store="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- SLOT: page meta -->
+<title>GROL Pass Support</title>
+<meta name="description" content="Help with GROL Pass: restoring purchases, prices, which FCC exams it covers, iPad, iCloud sync and reporting a question.">
+<link rel="canonical" href="https://trajectorylabs.io/grol/support.html">
+<meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trajectory Labs">
+<meta property="og:title" content="GROL Pass Support">
+<meta property="og:description" content="Help with GROL Pass: restoring purchases, prices, which FCC exams it covers, iPad, iCloud sync and reporting a question.">
+<meta property="og:url" content="https://trajectorylabs.io/grol/support.html">
+<meta property="og:image" content="https://trajectorylabs.io/grol/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="GROL Pass app icon: a white radar scope on a teal to navy background">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="GROL Pass Support">
+<meta name="twitter:description" content="Help with GROL Pass: restoring purchases, prices, which FCC exams it covers, iPad, iCloud sync and reporting a question.">
+<meta name="twitter:image" content="https://trajectorylabs.io/grol/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../shared/app-page.css">
+<!-- SLOT: per-app accent. GROL Pass radar blue, from the app's teal to navy icon.
+     Light: --accent-ink #0b6584 is 6.2:1 on --bg #f5f9f7, 6.5:1 on white, 5.4:1 on --accent-soft #d7eef5.
+     Dark:  --accent-ink #5cc8e6 is 9.6:1 on #0b1513 and 7.2:1 on the dark --accent-soft #12303a.
+     Text on the #38b6d8 fill is dark ink (#0a1a24, 7.5:1) in both modes. -->
+<style>
+:root {
+  --accent: #38b6d8;
+  --accent-ink: #0b6584;
+  --accent-soft: #d7eef5;
+  --accent-glow: rgba(56, 182, 216, .22);
+  --accent-shadow: rgba(11, 101, 132, .4);
+  --on-accent: #0a1a24;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent-ink: #5cc8e6; --accent-soft: #12303a; --accent-glow: rgba(56, 182, 216, .2); --accent-shadow: rgba(56, 182, 216, .35); }
+}
+:root[data-theme="dark"] { --accent-ink: #5cc8e6; --accent-soft: #12303a; --accent-glow: rgba(56, 182, 216, .2); --accent-shadow: rgba(56, 182, 216, .35); }
+/* GROL only: no screenshots before launch, so the hero shows the app icon in place of a phone. */
+.hero-icon { position: relative; width: min(78%, 300px); height: auto; border-radius: 22.5%; box-shadow: 0 30px 60px -20px var(--accent-shadow), var(--shadow); }
+@media (max-width: 860px) { .hero-icon { width: min(56%, 220px); } }
+/* Three plans, not four */
+.plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .plans.three { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ SHARED CHROME: nav (same on every app page) ============ -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="https://trajectorylabs.io" aria-label="Trajectory Labs home">
+      <svg viewBox="0 0 564 771" aria-hidden="true"><rect x="0" y="0" width="234" height="184" rx="6" fill="var(--teal)"/><path d="M233 184 H564 V361 H421 V500 C421 552 462 588 520 588 H564 V771 C370 771 238 650 233 470 Z" fill="var(--mint)"/></svg>
+      Trajectory Labs
+    </a>
+    <!-- SLOT: app crumb -->
+    <span class="crumb"><span class="sep" aria-hidden="true">/</span><img src="assets/app-icon.webp" width="26" height="26" alt="">GROL Pass</span>
+    <nav class="nav-links" aria-label="Page">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="support.html">Support</a>
+      <a class="keep" href="https://trajectorylabs.io/#apps">More apps</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <div class="prose">
+      <div class="side-id">
+        <img src="assets/app-icon.webp" width="44" height="44" alt="">
+        <span>GROL Pass<small>FCC Commercial Radio Exam Prep for iPhone and iPad</small></span>
+      </div>
+      <p class="label">Support</p>
+      <h1>GROL Pass Support</h1>
+      <p class="meta">Email <a href="mailto:support@trajectorylabs.io">support@trajectorylabs.io</a> and we will reply within two business days.</p>
+
+      <h2>Common questions</h2>
+      <div class="faq">
+        <div class="card">
+          <h3>How do I restore my purchase on a new device?</h3>
+          <p>Open Settings in the app and tap Restore Purchases. Use the same Apple Account you bought with.</p>
+        </div>
+        <div class="card">
+          <h3>What does it cost?</h3>
+          <p>The download is free, and all of Element 1 stays free, including unlimited practice exams, plus the first subelement of Element 3 and of Element 8. Element 3 is $9.99, Element 8 is $4.99, or get both for $12.99 (US prices; the App Store shows the price in your country). Every purchase is one-time, there is no subscription, and Family Sharing is included.</p>
+        </div>
+        <div class="card">
+          <h3>Which exams does it cover?</h3>
+          <p>Element 1 and Element 3 for the General Radiotelephone Operator License (GROL), and Element 8 for the Ship Radar Endorsement: all 1,044 questions in the FCC question pools approved in DA 09-1417, with an explanation for each and all 41 figures.</p>
+        </div>
+        <div class="card">
+          <h3>Does it work on iPad?</h3>
+          <p>Yes. GROL Pass runs on iPhone and iPad with a layout made for each. Buy once with your Apple Account and Restore Purchases unlocks it on your other devices.</p>
+        </div>
+        <div class="card">
+          <h3>Does my progress sync?</h3>
+          <p>Yes, if iCloud is on for your Apple Account. GROL Pass keeps your progress, streaks and awards in your own iCloud so they follow you to your other devices. No account is needed. You can turn it off in Settings.</p>
+        </div>
+        <div class="card">
+          <h3>Does it work offline?</h3>
+          <p>Yes. Every question, explanation and figure is on your device, so you can study without a connection.</p>
+        </div>
+        <div class="card">
+          <h3>Found a wrong answer?</h3>
+          <p>While you practice, tap the flag (Report a problem with this question), or email us the question ID (for example 3-1A1). We check every report against the official pool.</p>
+        </div>
+      </div>
+
+      <div class="backlinks">
+        <a class="btn primary" href="mailto:support@trajectorylabs.io">Email support</a>
+        <a class="btn secondary" href="index.html">GROL Pass home</a>
+        <a class="btn secondary" href="privacy.html">Privacy policy</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="legal">Questions come from the FCC's published Element 1, 3 and 8 question pools. GROL Pass is not affiliated with or endorsed by the FCC. <span class="store-live">Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</span></p>
+    <div class="row">
+      <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+        <a href="https://trajectorylabs.io">Trajectory Labs</a>
+      </nav>
+      <span>Made in Oklahoma</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
