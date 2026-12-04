@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Yadda app icon v2 ("Stand Night", mic edition). Source of truth for the iOS and Mac icons.
+       The Y doubles as the mic's yoke; the mic: silver grille head with slots, brand-warm handle. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E3189"/>
+      <stop offset="1" stop-color="#0D0D26"/>
+    </linearGradient>
+    <linearGradient id="head" x1="422" y1="0" x2="602" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C9CEDC"/>
+      <stop offset="0.35" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B4BACD"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="384" x2="0" y2="486" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF9F5A"/>
+      <stop offset="1" stop-color="#FF3F74"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- the Y: arc from (308,346) down through (512,618) up to (716,346), centre (512,406) -->
+  <path d="M308 346 A212 212 0 1 0 716 346" fill="none" stroke="#FFFFFF" stroke-width="80" stroke-linecap="round"/>
+  <path d="M512 616 L512 824" fill="none" stroke="#FFFFFF" stroke-width="80" stroke-linecap="round"/>
+  <!-- mic head (grille), seam, handle -->
+  <path d="M422 366 L422 246 A90 90 0 0 1 602 246 L602 366 Z" fill="url(#head)"/>
+  <rect x="463" y="212" width="98" height="26" rx="13" fill="#14163A"/>
+  <rect x="454" y="258" width="116" height="26" rx="13" fill="#14163A"/>
+  <rect x="454" y="304" width="116" height="26" rx="13" fill="#14163A"/>
+  <rect x="422" y="366" width="180" height="18" fill="#1B1D4D"/>
+  <path d="M434 384 L590 384 L590 408 A78 78 0 0 1 434 408 Z" fill="url(#warm)"/>
+</svg>
