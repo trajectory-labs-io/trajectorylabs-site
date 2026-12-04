@@ -221,12 +221,12 @@ strong { font-weight: 700; }
 :root[data-theme="dark"] .hero-phone { border: 7px solid #242c2e; border-radius: var(--hero-frame-radius, 43px); }
 @media (prefers-color-scheme: dark) and (min-width: 861px) {
   :root:not([data-theme="light"]) .hero-phone {
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 0 70px 8px var(--accent-glow), var(--shadow);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 0 56px 0 color-mix(in srgb, var(--accent-glow) 55%, transparent), var(--shadow);
   }
 }
 @media (min-width: 861px) {
   :root[data-theme="dark"] .hero-phone {
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 0 70px 8px var(--accent-glow), var(--shadow);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 0 56px 0 color-mix(in srgb, var(--accent-glow) 55%, transparent), var(--shadow);
   }
 }
 @media (max-width: 860px) {
