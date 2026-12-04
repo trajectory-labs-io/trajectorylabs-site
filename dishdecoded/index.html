@@ -56,6 +56,7 @@
 @media (min-width: 901px) { .shots { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 /* Match the drawn device corners in the screenshots (corner radius is 14.5% of the width) */
 .shot img, .hero-phone { border-radius: 14.5% / 6.94%; }
+.hero-phone { --hero-frame-radius: calc(14.5% + 7px) / calc(6.94% + 7px); }   /* dark-mode bezel, see app-page.css */
 /* Before/after comparison */
 .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .compare .card h3 { margin-bottom: 12px; }

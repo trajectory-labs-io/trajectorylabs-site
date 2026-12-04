@@ -211,6 +211,24 @@ strong { font-weight: 700; }
 .hero-art .dots i:nth-child(3) { top: 42%; right: 2%; width: 5px; height: 5px; background: var(--teal); }
 .hero-art .dots i:nth-child(4) { top: 8%; left: 18%; width: 5px; height: 5px; background: var(--teal); }
 .hero-phone { position: relative; width: min(100%, 330px); border-radius: 36px; box-shadow: var(--shadow); }
+/* Dark mode: the screenshot's black edge melts into the near-black page, so frame it like real hardware.
+   A border (bezel) survives the phone-width mask; the rim and accent glow are desktop only (the phone-width
+   rule removes the shadow and fades the bottom). border-box keeps the width; radius grows by the bezel so the
+   screen corners stay at 36px and concentric. Pages with their own radius set --hero-frame-radius (radius + 7px). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero-phone { border: 7px solid #242c2e; border-radius: var(--hero-frame-radius, 43px); }
+}
+:root[data-theme="dark"] .hero-phone { border: 7px solid #242c2e; border-radius: var(--hero-frame-radius, 43px); }
+@media (prefers-color-scheme: dark) and (min-width: 861px) {
+  :root:not([data-theme="light"]) .hero-phone {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 0 70px 8px var(--accent-glow), var(--shadow);
+  }
+}
+@media (min-width: 861px) {
+  :root[data-theme="dark"] .hero-phone {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .16), 0 0 70px 8px var(--accent-glow), var(--shadow);
+  }
+}
 @media (max-width: 860px) {
   .hero { padding: 24px 0 36px; }
   .hero .wrap { grid-template-columns: 1fr; gap: 40px; }

@@ -66,6 +66,7 @@
 @media (max-width: 600px) { .plans.two { grid-template-columns: 1fr; } }
 /* Match the drawn device corners in the screenshots (corner radius is 14.5% of the width) */
 .shot img, .hero-phone { border-radius: 14.5% / 6.92%; }
+.hero-phone { --hero-frame-radius: calc(14.5% + 7px) / calc(6.92% + 7px); }   /* dark-mode bezel, see app-page.css */
 /* Four screenshots instead of the template's five */
 @media (min-width: 901px) { .shots { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 </style>
