@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3RWS3273C6.com.trajectorylabs.keepstead"],
+        "components": [
+          { "/": "/keepstead/k", "comment": "Shared kit links: the kit is after the #" },
+          { "/": "/keepstead/k/", "comment": "Same, with a trailing slash" }
+        ]
+      }
+    ]
+  }
+}

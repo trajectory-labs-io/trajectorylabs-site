@@ -1,0 +1,167 @@
+<!doctype html>
+<!-- ============================================================
+     Keepstead shared kit link: trajectorylabs.io/keepstead/k/#CODE
+     The kit is the CODE after the #. Browsers never send that part to the server, so this page
+     (and the worker) never see anyone's kit. The script below only reads it to build the
+     app link keepstead://kit-import?k=CODE for the Open in Keepstead button.
+     On iPhone with the app installed, iOS opens the app directly instead of this page
+     (/.well-known/apple-app-site-association claims /keepstead/k and /keepstead/k/).
+     Same template and store switch as keepstead/index.html (data-store="soon" | "live").
+     ============================================================ -->
+<html lang="en" data-store="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A shared kit · Keepstead</title>
+<meta name="description" content="Someone shared an emergency kit with you in Keepstead. Open it in the app to see what's in it and add it to your kits.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://trajectorylabs.io/keepstead/k/">
+<meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<!-- Link preview (Messages, Slack...). Generic on purpose: the kit is after the # and never reaches the server. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keepstead">
+<meta property="og:title" content="A shared kit · Keepstead">
+<meta property="og:description" content="Open it in Keepstead to see what's in it and add it to your kits.">
+<meta property="og:url" content="https://trajectorylabs.io/keepstead/k/">
+<meta property="og:image" content="https://trajectorylabs.io/keepstead/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Keepstead app icon: a cream lantern with an orange flame on olive green">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="A shared kit · Keepstead">
+<meta name="twitter:description" content="Open it in Keepstead to see what's in it and add it to your kits.">
+<meta name="twitter:image" content="https://trajectorylabs.io/keepstead/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../../shared/app-page.css">
+<style>
+:root {
+  --accent: #556b2f;
+  --accent-ink: #556b2f;
+  --accent-soft: #e6ecd9;
+  --accent-glow: rgba(85, 107, 47, .2);
+  --accent-shadow: rgba(85, 107, 47, .45);
+  --on-accent: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --accent: #a9c26e; --accent-ink: #a9c26e; --accent-soft: #1f2a14;
+    --accent-glow: rgba(169, 194, 110, .2); --accent-shadow: rgba(169, 194, 110, .35); --on-accent: #0b1513;
+  }
+}
+:root[data-theme="dark"] {
+  --accent: #a9c26e; --accent-ink: #a9c26e; --accent-soft: #1f2a14;
+  --accent-glow: rgba(169, 194, 110, .2); --accent-shadow: rgba(169, 194, 110, .35); --on-accent: #0b1513;
+}
+.share-icon { width: 88px; height: 88px; border-radius: 22.5%; box-shadow: 0 18px 40px -16px var(--accent-shadow); margin-bottom: 20px; }
+.share-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 8px; }
+.prose ol { padding-left: 1.3em; }
+.prose ol li { margin: 6px 0; }
+.no-code .has-code, .has-code-page .no-code { display: none; }
+</style>
+</head>
+<body class="no-code">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ SHARED CHROME: nav ============ -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../../" aria-label="Trajectory Labs home">
+      <svg viewBox="0 0 564 771" aria-hidden="true"><rect x="0" y="0" width="234" height="184" rx="6" fill="var(--teal)"/><path d="M233 184 H564 V361 H421 V500 C421 552 462 588 520 588 H564 V771 C370 771 238 650 233 470 Z" fill="var(--mint)"/></svg>
+      Trajectory Labs
+    </a>
+    <span class="crumb"><span class="sep" aria-hidden="true">/</span><img src="../assets/app-icon.webp" width="26" height="26" alt="">Keepstead</span>
+    <nav class="nav-links" aria-label="Page">
+      <a href="../support.html">Support</a>
+      <a class="keep" href="../">Keepstead home</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <div class="prose">
+      <img class="share-icon" src="../assets/app-icon.webp" width="88" height="88" alt="Keepstead app icon: a cream lantern with an orange flame on olive green">
+      <p class="label">Shared kit</p>
+
+      <div class="has-code">
+        <h1>Someone shared a kit with you.</h1>
+        <p class="meta">Open it in Keepstead to see what's in it and add it to your kits. Nothing is added until you say so.</p>
+        <div class="share-actions">
+          <a id="open" class="btn accent" href="keepstead://kit-import">Open in Keepstead</a>
+          <button id="copy" class="btn secondary" type="button" hidden>Copy link</button>
+        </div>
+
+        <h2>If the button doesn't open the app</h2>
+        <ol>
+          <li>Tap Copy link above, or copy this page's address.</li>
+          <li>Open Keepstead and go to Kits.</li>
+          <li>Tap Add a shared kit and paste the link.</li>
+        </ol>
+      </div>
+
+      <div class="no-code">
+        <h1>This kit link is incomplete.</h1>
+        <p class="meta">The kit is in the part of the link after the # sign, and it looks like that part was cut off. Ask the person who sent it to share the kit again, then tap the new link.</p>
+      </div>
+
+      <h2>Don't have Keepstead yet?</h2>
+      <p>Keepstead is a private, offline tracker for emergency supplies, go-bags and kits. No account needed. <a href="../">Learn more about Keepstead</a>.</p>
+      <p class="store-soon">It's coming soon to the App Store for iPhone and iPad, and Google Play for Android.</p>
+      <div class="cta store-live">
+        <!-- Replace APP_ID at launch, as on keepstead/index.html. -->
+        <a class="store-badge" href="https://apps.apple.com/app/idAPP_ID" aria-label="Download Keepstead on the App Store">
+          <img src="../../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store">
+        </a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.trajectorylabs.keepstead" aria-label="Get Keepstead on Google Play">
+          <img src="../../shared/google-play-badge.png" width="188" height="56" alt="Get it on Google Play">
+        </a>
+      </div>
+
+      <h2>Your kit stays private</h2>
+      <p>The kit travels inside the link, after the # sign. Browsers don't send that part to websites, so this page never receives it. <a href="../privacy.html">Keepstead's privacy policy</a>.</p>
+    </div>
+  </div>
+</main>
+
+<!-- ============ SHARED CHROME: footer ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="legal">Keepstead is a record-keeping tool, not emergency advice. Follow guidance from your local emergency management agency. <span class="store-live">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</span></p>
+    <div class="row">
+      <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="../privacy.html">Privacy policy</a>
+        <a href="../support.html">Support</a>
+        <a href="../../">Trajectory Labs</a>
+      </nav>
+      <span>Made in Oklahoma</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Reads the kit code from after the # (never sent to the server) and points the button at the app.
+// Only base64url characters pass through, so nothing else can reach the app link.
+(function () {
+  var code = location.hash.slice(1).replace(/[^A-Za-z0-9_-]/g, '');
+  if (!code) return;
+  document.body.className = 'has-code-page';
+  document.getElementById('open').href = 'keepstead://kit-import?k=' + code;
+  var copy = document.getElementById('copy');
+  if (!navigator.clipboard) return;
+  copy.hidden = false;
+  copy.addEventListener('click', function () {
+    navigator.clipboard.writeText(location.href).then(function () {
+      copy.textContent = 'Copied'; copy.setAttribute('data-done', '');
+      setTimeout(function () { copy.textContent = 'Copy link'; copy.removeAttribute('data-done'); }, 1800);
+    });
+  });
+})();
+</script>
+</body>
+</html>
