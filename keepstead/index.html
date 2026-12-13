@@ -68,6 +68,8 @@
 /* Keepstead only: the hero phone and gallery images are full-screen captures with square corners, rounded here. */
 .hero-phone { height: auto; }
 .shot img { height: auto; }
+/* Six screenshots in one row on wide screens (the shared style fits five). */
+@media (min-width: 901px) { .shots { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; } }
 </style>
 <script>
 // Always open at the top unless the link points at a section (#...).
@@ -153,7 +155,7 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
     <div class="section-head">
       <p class="label">What's inside</p>
       <h2>See it before you need it.</h2>
-      <p>Your supplies, your kits and your gear, all on your phone and all working without a signal.</p>
+      <p>Your supplies, your kits, your plans and your gear, all on your phone and all working without a signal.</p>
     </div>
     <div class="shots">
       <figure class="shot">
@@ -175,6 +177,10 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
       <figure class="shot">
         <img src="assets/shot-maintenance.jpg" width="520" height="1130" loading="lazy" decoding="async" alt="Maintenance screen listing generator, fire extinguisher, sump pump and smoke alarm tasks, each overdue or due soon with a Done button">
         <figcaption><b>Keep your gear working</b>Generator runs, alarm tests and sump pump checks, marked done in one tap.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/shot-plan.jpg" width="520" height="1130" loading="lazy" decoding="async" alt="A home fire escape plan the family wrote: seven numbered steps, what to do after, the meeting place and who helps whom">
+        <figcaption><b>Your household’s plan</b>The steps, where to meet and who helps whom, with a reminder to practice.</figcaption>
       </figure>
     </div>
   </div>
@@ -231,8 +237,23 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
       </div>
       <div class="card accent-top">
         <span class="idx">09</span>
-        <h3>Print a checklist</h3>
-        <p>Print any packing list or kit, or save it as a PDF. Tape it inside the shelter door, with every item, amount and expiry date on paper.</p>
+        <h3>Emergency plans</h3>
+        <p>Write down what your household will do: the steps, where to meet, who helps whom and what to set up ahead. Share it with everyone at home, and get reminded to practice.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">10</span>
+        <h3>Emergency numbers</h3>
+        <p>Your doctor, vet, utilities and out-of-area contact in one place, ready to call with one tap, even when the phone's contacts aren't handy.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">11</span>
+        <h3>Emergency binder</h3>
+        <p>One PDF with your numbers, plans, kits, inventory and maintenance schedule. Print it for the shelf, or send it to family so they have it when your phone is dead.</p>
+      </div>
+      <div class="card accent-top">
+        <span class="idx">12</span>
+        <h3>PDF checklists</h3>
+        <p>Any plan, packing list or kit as a PDF to save, send or print. Tape it inside the shelter door, with every item, amount and expiry date on paper.</p>
       </div>
     </div>
   </div>
@@ -249,11 +270,11 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
     <div class="privacy-strip">
       <div class="card">
         <span class="big">Free</span>
-        <p>Your whole inventory, expiry reminders, maintenance, days of water and food, backups and kit sharing. One kit and three stock goals.</p>
+        <p>Your whole inventory, expiry reminders, maintenance, days of water and food, emergency plans and numbers, backups and kit sharing. One kit and three stock goals.</p>
       </div>
       <div class="card">
         <span class="big">Plus, $9.99 once</span>
-        <p>Unlimited kits and stock goals, printable checklists, and spreadsheet (CSV) export of your inventory and maintenance.</p>
+        <p>Unlimited kits and stock goals, the emergency binder, PDF checklists, your own icons for kits and plans, and spreadsheet (CSV) export.</p>
       </div>
       <div class="card">
         <span class="big">Buy once, keep it</span>
@@ -326,11 +347,12 @@ if (!location.hash) { window.scrollTo(0, 0); addEventListener('load', function (
 <!-- ============ SHARED CHROME: footer (SLOT: legal line) ============ -->
 <footer class="footer">
   <div class="wrap">
-    <p class="legal">Keepstead is a record-keeping tool, not emergency advice. Follow guidance from your local emergency management agency. <span class="store-live">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</span></p>
+    <p class="legal">Keepstead is a record-keeping tool, not emergency advice. Follow guidance from your local emergency management agency. <a href="terms.html">Terms of use</a>. <span class="store-live">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</span></p>
     <div class="row">
       <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
       <nav aria-label="Footer">
         <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of use</a>
         <a href="support.html">Support</a>
         <a href="../">Trajectory Labs</a>
       </nav>
