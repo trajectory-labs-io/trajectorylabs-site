@@ -33,7 +33,7 @@ HamPrep is the first instance. Copy the whole folder for the next app and work t
 3. **Smart banner**: the commented `apple-itunes-app` meta in the head of `index.html`. Uncomment it once the app is live.
 4. **Accent colors** in `assets/app-page.css`, section 2 ("per-app accent") and the two dark-mode blocks:
    - `--accent`: the brand fill. Dark ink (`--on-accent`) sits on it, so it can be a bright color.
-   - `--accent-ink`: text version for light mode. Must reach 4.5:1 against `--bg` (#f5f9f7). For orange that meant darkening #f2731a to #b04e00.
+   - `--accent-ink`: text version for light mode. Must reach 4.5:1 against `--bg` (#f7f8f8). For orange that meant darkening #f2731a to #b04e00.
    - `--accent-ink` in dark mode: a lighter tint that reaches 4.5:1 against #0b1513 (#ff9a52 for orange).
    - `--accent-soft`: tinted background for chips and the coming-soon pill, light and dark values.
    - `--accent-glow`: translucent accent for the hero blob.
