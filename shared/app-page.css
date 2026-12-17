@@ -6,11 +6,11 @@
 
 /* ---------- 1. Tokens: Trajectory Labs (do not edit per app) ---------- */
 :root {
-  --bg: #f5f9f7;
+  --bg: #f7f8f8;
   --surface: #ffffff;
   --ink: #0f1c1a;
   --muted: #4d5f5b;
-  --line: #c9dad3;
+  --line: #d3dad7;
   --teal: #006f66;
   --mint: #31e2b9;
   --mint-soft: #dcf8f0;
@@ -49,11 +49,11 @@
     --surface: #111f1c;
     --ink: #e9f3f0;
     --muted: #9db3ad;
-    --line: #1f3430;
+    --line: #2a443f;
     --teal: #3fb5a6;
     --mint: #31e2b9;
     --mint-soft: #123a32;
-    --band: #0f2e2a;
+    --band: #134a43;
     --band-ink: #e9f3f0;
     --on-teal: #0b1513;
     --focus: #31e2b9;
@@ -70,11 +70,11 @@
   --surface: #111f1c;
   --ink: #e9f3f0;
   --muted: #9db3ad;
-  --line: #1f3430;
+  --line: #2a443f;
   --teal: #3fb5a6;
   --mint: #31e2b9;
   --mint-soft: #123a32;
-  --band: #0f2e2a;
+  --band: #134a43;
   --band-ink: #e9f3f0;
   --on-teal: #0b1513;
   --focus: #31e2b9;
@@ -116,6 +116,7 @@ strong { font-weight: 700; }
   margin: 0 0 14px;
 }
 .label.accent { color: var(--accent-ink); }
+.hero .label { color: var(--accent-ink); }
 .lead { font-size: clamp(18px, 2vw, 21px); color: var(--muted); max-width: 34em; }
 .muted { color: var(--muted); }
 .skip {
@@ -208,8 +209,8 @@ strong { font-weight: 700; }
 .hero-art .dots i { position: absolute; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); opacity: .6; }
 .hero-art .dots i:nth-child(1) { top: 14%; right: 6%; }
 .hero-art .dots i:nth-child(2) { bottom: 22%; left: 6%; width: 6px; height: 6px; }
-.hero-art .dots i:nth-child(3) { top: 42%; right: 2%; width: 5px; height: 5px; background: var(--teal); }
-.hero-art .dots i:nth-child(4) { top: 8%; left: 18%; width: 5px; height: 5px; background: var(--teal); }
+.hero-art .dots i:nth-child(3) { top: 42%; right: 2%; width: 5px; height: 5px; }
+.hero-art .dots i:nth-child(4) { top: 8%; left: 18%; width: 5px; height: 5px; }
 .hero-phone { position: relative; width: min(100%, 330px); border-radius: 36px; box-shadow: var(--shadow); }
 /* Dark mode: the screenshot's black edge melts into the near-black page, so frame it like real hardware.
    A border (bezel) survives the phone-width mask; the rim and accent glow are desktop only (the phone-width
