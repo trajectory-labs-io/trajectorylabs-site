@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trajectorylabs.keepstead",
+      "sha256_cert_fingerprints": [
+        "09:5B:63:62:9D:47:82:A5:E9:9F:1E:69:F7:8A:25:09:4A:E1:7D:14:2B:27:79:C3:79:BD:E6:1C:3C:F8:03:A6",
+        "36:A2:D3:1F:25:06:07:AF:B4:53:9C:29:7C:F7:92:0C:7C:50:01:A3:4D:CC:AF:E5:3C:D6:FE:A2:ED:0F:AE:AD",
+        "02:23:A5:0F:AD:80:7E:92:B3:B4:6C:DA:D7:EC:89:DF:BC:F3:E2:DB:4B:BA:66:E2:EF:AB:EA:9A:B4:66:D7:38"
+      ]
+    }
+  }
+]
