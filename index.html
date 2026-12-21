@@ -11,11 +11,11 @@
 <style>
 /* Layout: a launch-arc hero (the logo's square as launch pad, life areas as waypoints), then calm single-column sections on a 1080px measure. */
 :root {
-  --bg: #f5f9f7;
+  --bg: #f7f8f8;
   --surface: #ffffff;
   --ink: #0f1c1a;
   --muted: #4d5f5b;
-  --line: #c9dad3;
+  --line: #d3dad7;
   --teal: #006f66;      /* logo square */
   --mint: #31e2b9;      /* logo body */
   --mint-soft: #dcf8f0;
@@ -29,14 +29,14 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0b1513; --surface: #111f1c; --ink: #e9f3f0; --muted: #9db3ad; --line: #1f3430;
-    --teal: #3fb5a6; --mint: #31e2b9; --mint-soft: #123a32; --band: #0f2e2a; --band-ink: #e9f3f0; --on-teal: #0b1513;
+    --bg: #0b1513; --surface: #111f1c; --ink: #e9f3f0; --muted: #9db3ad; --line: #2a443f;
+    --teal: #3fb5a6; --mint: #31e2b9; --mint-soft: #123a32; --band: #134a43; --band-ink: #e9f3f0; --on-teal: #0b1513;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0b1513; --surface: #111f1c; --ink: #e9f3f0; --muted: #9db3ad; --line: #1f3430;
-  --teal: #3fb5a6; --mint: #31e2b9; --mint-soft: #123a32; --band: #0f2e2a; --band-ink: #e9f3f0; --on-teal: #0b1513;
+  --bg: #0b1513; --surface: #111f1c; --ink: #e9f3f0; --muted: #9db3ad; --line: #2a443f;
+  --teal: #3fb5a6; --mint: #31e2b9; --mint-soft: #123a32; --band: #134a43; --band-ink: #e9f3f0; --on-teal: #0b1513;
   color-scheme: dark;
 }
 
@@ -177,6 +177,7 @@ section.block { padding-block: 72px; border-top: 1px solid var(--line); }
 .band .wrap { padding-block: 72px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: end; }
 .band h2 { font-size: clamp(32px, 4.4vw, 48px); line-height: 1.05; font-weight: 800; margin-top: 12px; }
 .band p { opacity: .85; margin-top: 14px; max-width: 32em; }
+.app-top .label { color: var(--muted); }
 .band .label { color: var(--mint); }
 .mail { display: grid; gap: 12px; justify-items: start; min-width: 0; }
 .mail .addr {
