@@ -75,7 +75,7 @@
       <p>Your handwriting, note titles, the action items Inkbrief finds and your settings are stored in the app on your iPad. They are not synced to iCloud by Inkbrief and are never sent to Trajectory Labs for storage. Your iPad's own backup may include them, under the settings you chose for your device.</p>
 
       <h2>When you tap Process</h2>
-      <p>Each note keeps one reader for life, and Inkbrief never sends a note to a different reader on its own. What happens to the pages depends on the reader you picked.</p>
+      <p>Each note keeps one reader for life, and Inkbrief never sends a note to a different reader on its own. The first time a reader would send pages off your iPad, Inkbrief asks you first. What happens to the pages depends on the reader you picked.</p>
       <ul>
         <li><strong>On this iPad.</strong> Your pages are read by Apple's on-device model. Nothing leaves your iPad.</li>
         <li><strong>Inkbrief AI (subscription).</strong> Images of the pages you process are sent over an encrypted connection through our server to Anthropic, whose Claude model reads them and returns the action items. Our server passes the request through and does not store or log your notes. Under Anthropic's standard commercial terms, Anthropic deletes API inputs and outputs within 30 days, except where it must keep them longer to enforce its usage policy or to comply with the law. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's retention policy</a>.</li>
@@ -87,6 +87,9 @@
 
       <h2>Reminders and Calendar</h2>
       <p>Inkbrief asks for access to Reminders and Calendar so it can add the items you approve. Nothing is added until you tap Approve. Calendar access is write only, so Inkbrief cannot read your calendar. Reminders access lets Inkbrief add the reminders you approve. You can turn either off at any time in your iPad's Settings.</p>
+
+      <h2>Finding your handwriting on the page</h2>
+      <p>When you tap an action item on the review screen, Inkbrief finds the line it came from using Apple's text recognition on your iPad. This happens on the device and nothing is sent.</p>
 
       <h2>Local network</h2>
       <p>If you set up your own AI server on your home or office network, iPadOS asks whether Inkbrief may use the local network. It is used only to reach that server.</p>
