@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-store="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- SLOT: page meta -->
+<title>Inkbrief Privacy Policy</title>
+<meta name="description" content="Inkbrief stores your notes on your iPad. Pages leave it only when you tap Process, and only to the reader you chose. No accounts, analytics or ads.">
+<link rel="canonical" href="https://trajectorylabs.io/inkbrief/privacy.html">
+<meta name="theme-color" content="#f5f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trajectory Labs">
+<meta property="og:title" content="Inkbrief Privacy Policy">
+<meta property="og:description" content="Inkbrief stores your notes on your iPad. Pages leave it only when you tap Process, and only to the reader you chose. No accounts, analytics or ads.">
+<meta property="og:url" content="https://trajectorylabs.io/inkbrief/privacy.html">
+<meta property="og:image" content="https://trajectorylabs.io/inkbrief/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../shared/app-page.css">
+<!-- Inkbrief blue accent; keep in sync with index.html. -->
+<style>
+:root {
+  --accent: #4a88ff;
+  --accent-ink: #1d5bd6;
+  --accent-soft: #dde8ff;
+  --accent-glow: rgba(74, 136, 255, .22);
+  --accent-shadow: rgba(29, 91, 214, .4);
+  --on-accent: #0a1430;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent-ink: #7fa8ff; --accent-soft: #16264a; --accent-shadow: rgba(74, 136, 255, .35); }
+}
+:root[data-theme="dark"] { --accent-ink: #7fa8ff; --accent-soft: #16264a; --accent-shadow: rgba(74, 136, 255, .35); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ SHARED CHROME: nav ============ -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Trajectory Labs home">
+      <svg viewBox="0 0 564 771" aria-hidden="true"><rect x="0" y="0" width="234" height="184" rx="6" fill="var(--teal)"/><path d="M233 184 H564 V361 H421 V500 C421 552 462 588 520 588 H564 V771 C370 771 238 650 233 470 Z" fill="var(--mint)"/></svg>
+      Trajectory Labs
+    </a>
+    <span class="crumb"><span class="sep" aria-hidden="true">/</span><img src="assets/app-icon.webp" width="26" height="26" alt="">Inkbrief</span>
+    <nav class="nav-links" aria-label="Page">
+      <a href="support.html">Support</a>
+      <a class="keep" href="index.html">Inkbrief home</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <div class="prose">
+      <div class="side-id">
+        <img src="assets/app-icon.webp" width="44" height="44" alt="">
+        <span>Inkbrief<small>Handwritten notes to action items, for iPad</small></span>
+      </div>
+      <p class="label">Privacy</p>
+      <h1>Inkbrief Privacy Policy</h1>
+      <p class="meta">Effective December 2026. Published by Trajectory Labs.</p>
+
+      <!-- Legal wording below. Keep it true to the app (~/src/inkbrief, STATE.md key facts). -->
+      <h2>The short version</h2>
+      <p>Inkbrief has no accounts, no analytics and no advertising. Your notes are stored on your iPad. A page of your notes leaves your iPad only when you tap Process, and only to the reader you chose for that note.</p>
+
+      <h2>Your notes stay on your iPad</h2>
+      <p>Your handwriting, note titles, the action items Inkbrief finds and your settings are stored in the app on your iPad. They are not synced to iCloud by Inkbrief and are never sent to Trajectory Labs for storage. Your iPad's own backup may include them, under the settings you chose for your device.</p>
+
+      <h2>When you tap Process</h2>
+      <p>Each note keeps one reader for life, and Inkbrief never sends a note to a different reader on its own. What happens to the pages depends on the reader you picked.</p>
+      <ul>
+        <li><strong>On this iPad.</strong> Your pages are read by Apple's on-device model. Nothing leaves your iPad.</li>
+        <li><strong>Inkbrief AI (subscription).</strong> Images of the pages you process are sent over an encrypted connection through our server to Anthropic, whose Claude model reads them and returns the action items. Our server passes the request through and does not store or log your notes. Under Anthropic's standard commercial terms, Anthropic deletes API inputs and outputs within 30 days, except where it must keep them longer to enforce its usage policy or to comply with the law. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic's retention policy</a>.</li>
+        <li><strong>Your own AI server.</strong> Pages go only to the server address you entered, under that server's own terms. Any key you enter is kept in this iPad's Keychain and is never sent to us.</li>
+      </ul>
+
+      <h2>Subscription</h2>
+      <p>Purchases are handled by Apple. We never see your name, Apple Account or payment details. To check that a subscription is active, the app sends Apple's signed proof of purchase to our server, which keeps only a count of pages processed in the current billing period, filed under Apple's anonymous purchase number. That count is deleted a week after the period ends.</p>
+
+      <h2>Reminders and Calendar</h2>
+      <p>Inkbrief asks for access to Reminders and Calendar so it can add the items you approve. Nothing is added until you tap Approve. Calendar access is write only, so Inkbrief cannot read your calendar. Reminders access lets Inkbrief add the reminders you approve. You can turn either off at any time in your iPad's Settings.</p>
+
+      <h2>Local network</h2>
+      <p>If you set up your own AI server on your home or office network, iPadOS asks whether Inkbrief may use the local network. It is used only to reach that server.</p>
+
+      <h2>Feedback</h2>
+      <p>If you email us, we receive only what you send, and use it only to reply to you.</p>
+
+      <h2>Children</h2>
+      <p>Inkbrief is not directed at children and collects no personal data from anyone.</p>
+
+      <h2>Changes</h2>
+      <p>If a future version changes what leaves your iPad, we will update this policy before it ships.</p>
+
+      <h2>Questions</h2>
+      <p>Email <a href="mailto:support@trajectorylabs.io">support@trajectorylabs.io</a>.</p>
+
+      <div class="backlinks">
+        <a class="btn secondary" href="index.html">Inkbrief home</a>
+        <a class="btn secondary" href="support.html">Support</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ============ SHARED CHROME: footer ============ -->
+<footer class="footer">
+  <div class="wrap">
+        <div class="row">
+      <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="support.html">Support</a>
+        <a href="../">Trajectory Labs</a>
+      </nav>
+      <span>Made in Oklahoma</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
