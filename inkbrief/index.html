@@ -1,17 +1,16 @@
 <!doctype html>
 <!-- ============================================================
      Trajectory Labs app page (from the hamprep template, see hamprep/TEMPLATE.md).
-     Served at trajectorylabs.io/inkbrief/. Coming soon: no store badge, no prices.
+     Served at trajectorylabs.io/inkbrief/. Live on the App Store since Dec 22, 2026 (id6842664485), iPad only, US only.
      Facts come from the Inkbrief channel notes (Dec 2026). Claim nothing they don't support.
-     STORE STATE SWITCH: data-store="soon" now. At launch: add a badge with the real App Store id,
-     a smart banner, screenshots, a privacy.html and a support.html.
+     STORE STATE: data-store="live". Prices are not on the page. Privacy and support: privacy.html, support.html.
      ============================================================ -->
-<html lang="en" data-store="soon">
+<html lang="en" data-store="live">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Inkbrief: Handwritten Meeting Notes to Action Items for iPad</title>
-<meta name="description" content="Write meeting notes by hand with Apple Pencil, tap Process, and Inkbrief turns them into tasks and events for Reminders and Calendar. Your ink is kept. Coming soon for iPad.">
+<meta name="description" content="Write meeting notes by hand with Apple Pencil, tap Process, and Inkbrief turns them into tasks and events for Reminders and Calendar. Your ink is kept. On the App Store for iPad.">
 <link rel="canonical" href="https://trajectorylabs.io/inkbrief/">
 <meta name="theme-color" content="#f7f8f8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
@@ -20,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajectory Labs">
 <meta property="og:title" content="Inkbrief: Handwritten Notes to Action Items">
-<meta property="og:description" content="Write by hand with Apple Pencil, tap Process, review, and send tasks and events to Reminders and Calendar. Coming soon for iPad.">
+<meta property="og:description" content="Write by hand with Apple Pencil, tap Process, review, and send tasks and events to Reminders and Calendar. On the App Store for iPad.">
 <meta property="og:url" content="https://trajectorylabs.io/inkbrief/">
 <meta property="og:image" content="https://trajectorylabs.io/inkbrief/icon.png">
 <meta property="og:image:width" content="512">
@@ -28,8 +27,9 @@
 <meta property="og:image:alt" content="Inkbrief app icon: a white click pen as the I and two pages as the B, one with writing lines and one with a check, on navy">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Inkbrief: Handwritten Notes to Action Items">
-<meta name="twitter:description" content="Write by hand with Apple Pencil, tap Process, review, and send tasks and events to Reminders and Calendar. Coming soon for iPad.">
+<meta name="twitter:description" content="Write by hand with Apple Pencil, tap Process, review, and send tasks and events to Reminders and Calendar. On the App Store for iPad.">
 <meta name="twitter:image" content="https://trajectorylabs.io/inkbrief/icon.png">
+<meta name="apple-itunes-app" content="app-id=6842664485">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500&display=swap">
@@ -48,7 +48,7 @@
   :root:not([data-theme="light"]) { --accent-ink: #7fa8ff; --accent-soft: #16264a; --accent-shadow: rgba(74, 136, 255, .35); }
 }
 :root[data-theme="dark"] { --accent-ink: #7fa8ff; --accent-soft: #16264a; --accent-shadow: rgba(74, 136, 255, .35); }
-/* Coming soon, no screenshots yet: the hero shows the app icon in place of a device. */
+/* No screenshots on the page yet: the hero shows the app icon in place of a device. */
 .hero-icon { position: relative; width: min(78%, 300px); height: auto; border-radius: 22.5%; box-shadow: 0 30px 60px -20px var(--accent-shadow), var(--shadow); }
 @media (max-width: 860px) { .hero-icon { width: min(56%, 220px); } }
 </style>
@@ -87,10 +87,13 @@
       <h1>Take notes by hand. <span class="accent">Leave with your to-do list.</span></h1>
       <p class="lead">Write freely with Apple Pencil, the way you already take notes. Tap Process and Inkbrief reads your pages, finds the tasks and dates, and sends them to Reminders and Calendar once you have checked them.</p>
       <div class="cta">
-        <span class="soon-pill store-soon"><span class="dot" aria-hidden="true"></span>Coming soon</span>
+        <!-- Apple's official badge, artwork untouched. -->
+        <a class="store-badge store-live" href="https://apps.apple.com/us/app/inkbrief-handwritten-notes/id6842664485" aria-label="Download Inkbrief on the App Store">
+          <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store">
+        </a>
         <a class="btn secondary" href="#how">See how it works</a>
       </div>
-      <p class="cta-note store-soon">Coming soon to the App Store for iPad.</p>
+      <p class="cta-note">Free to download on the App Store for iPad, with an optional subscription. Available in the U.S.</p>
     </div>
     <div class="hero-art" aria-hidden="true">
       <div class="orb"></div>
@@ -191,10 +194,13 @@
   <div class="wrap">
     <div class="section-head cta-head">
       <p class="label accent">Get Inkbrief</p>
-      <h2>Almost ready to write.</h2>
-      <p>Inkbrief is in testing on iPad now. The App Store link will appear here when it launches.</p>
+      <h2>Ready when your next meeting starts.</h2>
+      <p>Free to download on the App Store for iPad, with an optional subscription. Available in the U.S.</p>
     </div>
     <div class="cta">
+      <a class="store-badge store-live" href="https://apps.apple.com/us/app/inkbrief-handwritten-notes/id6842664485" aria-label="Download Inkbrief on the App Store">
+    <img src="../shared/app-store-badge-black.svg" width="168" height="56" alt="Download on the App Store" loading="lazy">
+      </a>
       <a class="btn secondary" href="https://trajectorylabs.io/#apps">More apps from Trajectory Labs</a>
     </div>
   </div>
@@ -205,7 +211,7 @@
   <div class="wrap">
     <div>
       <p class="label">Questions</p>
-      <h2>Want to know more before launch?</h2>
+      <h2>Questions about Inkbrief?</h2>
       <p>Email us and we will reply within two business days.</p>
     </div>
     <div class="band-mail">
@@ -217,7 +223,7 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p class="legal">Apple, iPad, Apple Pencil, Reminders and Calendar are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</p>
+    <p class="legal">Apple, the Apple logo, iPad, Apple Pencil, Reminders and Calendar are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
     <div class="row">
       <span>&copy; 2026 Trajectory Labs, LLC. All rights reserved.</span>
       <nav aria-label="Footer">
